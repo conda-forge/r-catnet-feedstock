@@ -3,7 +3,7 @@
 
 package:
   name: r-catnet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fb0f055cd862d10533fa6c2d099bc54b42c1e3078c21a21bab98a7393962d5e1
 
 build:
-  number: 3
+  number: 4
   rpaths:
     - lib/R/lib/
     - lib/
